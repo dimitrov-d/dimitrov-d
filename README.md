@@ -15,9 +15,9 @@
 
 
 ## Statistics
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dimitrov-d&show_icons=true&locale=en&layout=compact" alt="dimitrov-d" /></p>
+<p><img align="left" src="./profile/top-langs.svg" alt="dimitrov-d" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dimitrov-d&show_icons=true&locale=en" alt="dimitrov-d" /></p>
+<p>&nbsp;<img align="center" src="./profile/stats.svg" alt="dimitrov-d" /></p>
 
 <!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dimitrov-d&column=5&margin-w=15&margin-h=15" alt="dimitrov-d" /></a> </p> -->
 
